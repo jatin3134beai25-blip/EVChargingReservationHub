@@ -1,0 +1,7 @@
+db.properties
+out/
+bin/
+.settings/
+.DS_Store
+.metadata/
+*.class

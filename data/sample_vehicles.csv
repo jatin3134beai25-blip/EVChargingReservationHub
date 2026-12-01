@@ -1,0 +1,5 @@
+vehicle_number,owner_name,model_name,connector_type,battery_kwh
+CH01EV1001,Arushi Kashyap,Tata Nexon EV,CCS2,40.5
+CH01EV2045,Rohan Verma,MG ZS EV,CCS2,50.3
+PB65EV3310,Simran Kaur,Hyundai Kona,TYPE2,39.2
+HR26EV7788,Aditya Sharma,Mahindra XUV400,CCS2,39.4
